@@ -1,0 +1,79 @@
+{
+  "N_EMP": 1200,
+  "N_DEPT": 40,
+  "N_ROUTINE_DEPT": 20,
+  "N_TREAT_DEPT": 16,
+  "DEPT_SELECTION_STRENGTH": 1.0,
+  "LICENSE_LOTTERY_P": 0.6,
+  "GRADE_P": {
+    "사원": 0.28,
+    "대리": 0.3,
+    "과장": 0.16,
+    "차장": 0.14,
+    "부장": 0.12
+  },
+  "GRADE_TENURE_MEAN": {
+    "사원": 1.5,
+    "대리": 4.5,
+    "과장": 8.5,
+    "차장": 13,
+    "부장": 18
+  },
+  "TENURE_SD": 1.8,
+  "FEMALE_P": 0.48,
+  "PERF_SHARE": {
+    "S": 0.1,
+    "A": 0.25,
+    "B": 0.4,
+    "C": 0.2,
+    "D": 0.05
+  },
+  "BASE_THROUGHPUT": {
+    "정형": 130,
+    "비정형": 90
+  },
+  "ABILITY_ON_LOG_THR": 0.15,
+  "DEPT_EFFECT_SD": 0.08,
+  "QUARTER_TREND": 0.01,
+  "THR_NOISE_SD": 0.08,
+  "TAU_BASE": {
+    "정형": 0.12,
+    "비정형": 0.06
+  },
+  "TAU_LOW_TENURE": 0.05,
+  "TAU_LOW_PERF": 0.04,
+  "TAU_HIGH_PERF": -0.03,
+  "RAMP_FIRST_QUARTER": 0.6,
+  "REWORK_BASE": 0.08,
+  "REWORK_CHANGE": {
+    "정형": -0.1,
+    "비정형": 0.0,
+    "비정형_고성과": 0.05
+  },
+  "A_JR": {
+    "정형": 0.45,
+    "비정형": 0.3
+  },
+  "A_JD": 0.2,
+  "A_JD_AGE45": 0.15,
+  "STABILITY": 0.5,
+  "B_ENG_JR": 0.4,
+  "B_ENG_JD": -0.15,
+  "B_BUR_JD": 0.4,
+  "B_BUR_JR": -0.2,
+  "B_TI_ENG": -0.35,
+  "B_TI_BUR": 0.3,
+  "B_TI_TENURE": -0.15,
+  "LATENT_NOISE_SD": 0.7,
+  "ITEM_LOADINGS": [
+    0.85,
+    0.8,
+    0.75
+  ],
+  "ITEM_NOISE_SD": 0.5,
+  "POST_NONRESPONSE": 0.1,
+  "POST_NONRESPONSE_HIGH_TI": 0.05,
+  "ANNUAL_VOLUNTARY_TURNOVER": 0.108,
+  "HAZARD_TI": 0.55,
+  "HAZARD_TENURE": -0.25
+}
